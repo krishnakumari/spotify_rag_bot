@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+streamlit
+requests
+python-dotenv
+pymupdf
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-neo4j
+neo4j
+faiss-cpu
+rank-bm25
+sentence-transformers
